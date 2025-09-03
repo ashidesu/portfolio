@@ -1,0 +1,53 @@
+body{
+    background-image: radial-gradient(circle at center, rgb(77, 190, 255), rgb(3, 21, 122));
+    background-repeat:no-repeat;
+	background-attachment:fixed;
+	background-position:center;
+	background-size:cover;
+}
+.centerContainer{
+    position:absolute;
+    width:70%;
+    height:70%;
+    background-color: rgba(255, 255, 255, 0.178);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 25px;
+    border:1px;
+}
+.gameTable{
+    position:relative;
+    height: 90%;
+    width: 90%;
+    border: 2px;
+    border-color:black;
+    border-style: solid;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+td, tr{
+    position:relative;
+    border: 1px;
+    border-color:black;
+    border-style: solid;
+}
+.gameCell{
+    text-align: center;
+}
+.cell{
+    background-color: rgba(255, 255, 255, 0);
+    border:none;
+    height: 150px;
+    width: 150px;
+}
+.cells{
+    font-size:120px;
+    margin:0px;
+}
+.winnerBanner{
+    color: white;
+    position:sticky;
+    
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hellooo</title>
+    <link href = "tictactoe.css" rel = "stylesheet">
+</head>
+<body>
+    <div class = "centerContainer">
+        <table class = "gameTable">
+            <tr>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction1()"><p id = "cell1" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction2()"><p id = "cell2" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction3()"><p id = "cell3" class = "cells"></p></button></div></td>
+            </tr>
+            <tr>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction4()"><p id = "cell4" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction5()"><p id = "cell5" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction6()"><p id = "cell6" class = "cells"></p></button></div></td>
+            </tr>
+            <tr>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction7()"><p id = "cell7" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction8()"><p id = "cell8" class = "cells"></p></button></div></td>
+                <td><div class = "gameCell"><button class = "cell" onclick = "XOFunction9()"><p id = "cell9" class = "cells"></p></button></div></td>
+            </tr>
+        </table>
+    </div>
+    <p id = "winnerBanner" class = "winnerBanner"></p>
+    <button class = "resetGame" onclick = "resetGame()">Reset</button>
+    <script src = "tictactoe.js"></script>
+    
+</body>
+</html>
